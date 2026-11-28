@@ -7,7 +7,7 @@ PRODUCT_PACKAGES += \
     libcamera_mianode_jni.xiaomi \
     libgui_shim_miuicamera \
     libmicampostproc_client \
-    vendor.xiaomi.hardware.campostproc@1.0 \
+    vendor.xiaomi.hardware.campostproc@1.0-miuicamera \
     privapp-permissions-miuicamera.xml \
     public.libraries-xiaomi.txt \
     miuicamera-hiddenapi-package-allowlist.xml
