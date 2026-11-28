@@ -11,6 +11,7 @@ android_app_import {
         "GoogleCameraGo",
     ],
     presigned: true,
+    preprocessed: true,
     privileged: true,
     dex_preopt: {
         enabled: false,
